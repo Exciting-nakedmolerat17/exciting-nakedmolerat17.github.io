@@ -1,4 +1,4 @@
-# Plan de Carrera · Ingeniería Comercial USM — v2.8
+# Plan de Carrera · Ingeniería Comercial USM — v2.9
 
 ## Actualización v1.3
 
@@ -107,3 +107,9 @@ Se elimina de la leyenda el mensaje «✓ en el círculo = marcar como aprobado�
 ## Ajuste visual v2.8
 - Se alinea el título «Malla curricular» y la leyenda de estados con el margen interior del bloque principal de Ingeniería Comercial.
 - Se ajusta el margen para mantener la simetría en escritorio y celular, sin alterar la distribución de la malla ni las demás vistas.
+
+
+## Ajuste de espaciado v2.9
+- Se aumenta la separación vertical entre el encabezado principal y el título «Malla curricular».
+- Se amplía ligeramente el espacio entre el título, la leyenda de estados y el contenido, manteniendo la alineación horizontal.
+- Se ajustan los mismos espacios para celular.
