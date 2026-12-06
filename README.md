@@ -1,4 +1,4 @@
-# Plan de Carrera · Ingeniería Comercial USM — v3.2
+# Plan de Carrera · Ingeniería Comercial USM — v3.3
 
 ## Actualización v1.3
 
@@ -139,3 +139,10 @@ Se elimina de la leyenda el mensaje «✓ en el círculo = marcar como aprobado�
 - La leyenda de estados (Aprobado, En curso, etc.) queda justo debajo del título y alineada a su izquierda.
 - La leyenda de departamentos se mueve a la derecha, en la misma línea de la leyenda de estados.
 - En celular las leyendas se apilan para evitar que se compriman o se corten.
+
+
+## Ajustes v3.3
+- Se reduce el espacio entre las pestañas y el título «Malla curricular».
+- Se corrige la alineación entre la leyenda de estados y la leyenda de departamentos.
+- La leyenda de estados queda alineada con «Malla curricular» y la de departamentos queda alineada a la derecha, compartiendo la misma base visual.
+- Se refinan algunas sobreescrituras de espaciado para evitar desajustes de CSS entre versiones.

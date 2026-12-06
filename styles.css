@@ -829,3 +829,103 @@ body.dark-mode .semester-grid::-webkit-scrollbar-thumb{background:#60748f;border
     gap:8px 13px;
   }
 }
+
+
+/* v3.3 — tighter spacing and cleaner legend alignment */
+@media(min-width:821px){
+  /* Closer relationship between tabs and section title */
+  .main-nav{
+    margin-top:10px !important;
+    margin-bottom:24px !important;
+  }
+
+  .malla-heading-row{
+    margin:0 0 8px !important;
+  }
+
+  /* Both legends live on one aligned row */
+  .legend-row{
+    display:grid !important;
+    grid-template-columns:minmax(0,1fr) auto;
+    align-items:end !important;
+    column-gap:22px;
+    row-gap:8px;
+    width:100%;
+    margin:0 0 12px !important;
+  }
+
+  #mallaView > .status-legend{
+    display:flex !important;
+    align-items:center !important;
+    justify-content:flex-start !important;
+    align-self:end;
+    flex-wrap:wrap;
+    gap:10px 16px !important;
+    margin:0 !important;
+    padding:0 !important;
+    line-height:1.1;
+  }
+
+  .department-key-wrap{
+    display:flex !important;
+    align-items:flex-end !important;
+    justify-content:flex-end !important;
+    align-self:end;
+    flex-direction:row !important;
+    gap:10px !important;
+    margin:0 !important;
+    min-width:0;
+    max-width:52%;
+  }
+
+  .department-legend-title{
+    margin:0 0 1px 0 !important;
+    white-space:nowrap;
+    line-height:1;
+  }
+
+  .department-legend{
+    display:flex !important;
+    align-items:center !important;
+    justify-content:flex-end !important;
+    flex-wrap:wrap;
+    gap:8px 14px !important;
+    margin:0 !important;
+    padding:0 !important;
+    line-height:1.1;
+  }
+
+  .department-key{
+    align-items:center;
+    line-height:1.1;
+    white-space:nowrap;
+  }
+}
+
+@media(max-width:820px){
+  .main-nav{
+    margin-top:6px !important;
+    margin-bottom:22px !important;
+  }
+
+  .malla-heading-row{
+    margin:0 0 8px !important;
+  }
+
+  .legend-row{
+    display:flex !important;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:8px;
+    margin:0 0 12px !important;
+  }
+
+  #mallaView > .status-legend{
+    margin:0 !important;
+    padding:0 !important;
+  }
+
+  .department-key-wrap{
+    margin:0 !important;
+  }
+}
