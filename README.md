@@ -1,4 +1,4 @@
-# Plan de Carrera · Ingeniería Comercial USM — v3.4
+# Plan de Carrera · Ingeniería Comercial USM — v3.5
 
 ## Actualización v1.3
 
@@ -148,8 +148,14 @@ Se elimina de la leyenda el mensaje «✓ en el círculo = marcar como aprobado�
 - Se refinan algunas sobreescrituras de espaciado para evitar desajustes de CSS entre versiones.
 
 
-## Ajustes v3.4
+## Ajustes v3.5
 - La leyenda de estados y la leyenda de departamentos quedan a la misma altura en una sola línea en escritorio.
 - Se evita que los departamentos se apilen en dos líneas; ahora se compactan en una fila continua.
 - Se reduce un poco más el espacio entre las pestañas y el título “Malla curricular”.
 - Se refinan detalles de alineación y espaciado para evitar nuevos desajustes visuales.
+
+
+## Ajuste v3.5
+- Corrección del selector CSS de la leyenda de estados: estaba apuntando a un hijo directo, pero el elemento está anidado dentro de `.legend-row`.
+- En escritorio, las leyendas de estados y departamentos comparten ahora el mismo eje vertical, sin apilar los departamentos.
+- Se conserva el apilado de leyendas en móvil para evitar compresión.

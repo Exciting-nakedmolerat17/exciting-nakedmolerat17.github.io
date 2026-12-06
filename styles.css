@@ -386,7 +386,7 @@ body.dark-mode .department-key i{box-shadow:0 0 0 1px rgba(255,255,255,.14)}
   line-height:1.2;
   margin:0;
 }
-#mallaView > .status-legend{
+.legend-row > .status-legend{
   padding-left:34px;
   margin-top:0;
   margin-bottom:18px;
@@ -397,7 +397,7 @@ body.dark-mode .department-key i{box-shadow:0 0 0 1px rgba(255,255,255,.14)}
     margin-top:22px;
     margin-bottom:16px;
   }
-  #mallaView > .status-legend{
+  .legend-row > .status-legend{
     padding-left:22px;
     gap:12px 16px;
     margin-bottom:16px;
@@ -761,7 +761,7 @@ body.dark-mode .semester-grid::-webkit-scrollbar-thumb{background:#60748f;border
     min-height:24px;
     margin:0 0 15px;
   }
-  #mallaView > .status-legend{
+  .legend-row > .status-legend{
     display:flex;
     align-items:center;
     justify-content:flex-start;
@@ -807,7 +807,7 @@ body.dark-mode .semester-grid::-webkit-scrollbar-thumb{background:#60748f;border
     width:100%;
     margin:0 0 14px;
   }
-  #mallaView > .status-legend{
+  .legend-row > .status-legend{
     display:flex;
     align-items:center;
     justify-content:flex-start;
@@ -854,7 +854,7 @@ body.dark-mode .semester-grid::-webkit-scrollbar-thumb{background:#60748f;border
     margin:0 0 12px !important;
   }
 
-  #mallaView > .status-legend{
+  .legend-row > .status-legend{
     display:flex !important;
     align-items:center !important;
     justify-content:flex-start !important;
@@ -920,7 +920,7 @@ body.dark-mode .semester-grid::-webkit-scrollbar-thumb{background:#60748f;border
     margin:0 0 12px !important;
   }
 
-  #mallaView > .status-legend{
+  .legend-row > .status-legend{
     margin:0 !important;
     padding:0 !important;
   }
@@ -951,7 +951,7 @@ body.dark-mode .semester-grid::-webkit-scrollbar-thumb{background:#60748f;border
     margin: 0 0 12px !important;
   }
 
-  #mallaView > .status-legend{
+  .legend-row > .status-legend{
     flex: 0 0 auto !important;
     flex-wrap: nowrap !important;
     white-space: nowrap !important;
@@ -961,7 +961,7 @@ body.dark-mode .semester-grid::-webkit-scrollbar-thumb{background:#60748f;border
     line-height: 1 !important;
   }
 
-  #mallaView > .status-legend span{
+  .legend-row > .status-legend span{
     white-space: nowrap;
   }
 
@@ -1015,5 +1015,66 @@ body.dark-mode .semester-grid::-webkit-scrollbar-thumb{background:#60748f;border
   .main-nav{
     margin-top: 6px !important;
     margin-bottom: 20px !important;
+  }
+}
+
+
+/* v3.5 — align both legend groups on the exact same horizontal centerline */
+@media (min-width: 821px){
+  .legend-row{
+    display:flex !important;
+    align-items:center !important;
+    justify-content:space-between !important;
+    flex-wrap:nowrap !important;
+    gap:18px !important;
+    min-height:20px !important;
+  }
+
+  .legend-row > .status-legend{
+    display:flex !important;
+    align-items:center !important;
+    align-self:center !important;
+    flex:0 0 auto !important;
+    flex-wrap:nowrap !important;
+    white-space:nowrap !important;
+    margin:0 !important;
+    padding:0 !important;
+    line-height:1 !important;
+  }
+
+  .department-key-wrap{
+    display:flex !important;
+    align-items:center !important;
+    align-self:center !important;
+    flex-direction:row !important;
+    flex:1 1 auto !important;
+    min-width:0 !important;
+    margin:0 0 0 auto !important;
+    padding:0 !important;
+  }
+
+  .department-legend-title{
+    display:inline-flex !important;
+    align-items:center !important;
+    align-self:center !important;
+    margin:0 !important;
+    padding:0 !important;
+    line-height:1 !important;
+  }
+
+  .department-legend{
+    display:flex !important;
+    align-items:center !important;
+    align-self:center !important;
+    flex-wrap:nowrap !important;
+    margin:0 !important;
+    padding:0 !important;
+    line-height:1 !important;
+  }
+
+  .department-key{
+    display:inline-flex !important;
+    align-items:center !important;
+    line-height:1 !important;
   }
 }
