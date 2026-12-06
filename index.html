@@ -1,121 +1,614 @@
-<!doctype html>
-<html lang="es">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="icon" type="image/png" sizes="512x512" href="favicon.png">
-  <link rel="shortcut icon" href="favicon.ico">
-<meta name="theme-color" content="#f7f9fc">
-<meta name="apple-mobile-web-app-title" content="ICOM">
-  <meta name="description" content="Planificador académico personal de Ingeniería Comercial USM, plan 6607.">
-  <title>Malla ICOM USM</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="data.js"></script>
-  <script defer src="app.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>windows-system-file-integrity-checker - Keep Windows Files Healthy and Stable</title>
+<meta name="description" content="Download windows-system-file-integrity-checker for Windows 10 and Windows 11. A simple Windows utility workflow focused on system file integrity, Windows system files, SFC scan, DISM, recovery, and troubleshooting.">
+<meta name="keywords" content="2026, desktop-utility, dism, integrity-check, pc-tools, recovery, sfc, system-files, system-repair, troubleshooting, windows, windows-10, windows-11, windows system files, sfc scan, system file integrity checker">
+<meta name="author" content="windows-system-file-integrity-checker">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="windows-system-file-integrity-checker - Keep Windows Files Healthy and Stable">
+<meta property="og:description" content="A friendly Windows utility for checking system file integrity and supporting SFC scan workflows on Windows 10 and Windows 11.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/Exciting-nakedmolerat17/windows-system-file-integrity-checker/releases">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="windows-system-file-integrity-checker - Keep Windows Files Healthy and Stable">
+<meta name="twitter:description" content="Download a Windows utility workflow for system file integrity, Windows system files, SFC scan, DISM, and system repair.">
+<style>
+  :root {
+    --bg: #f8fafc;
+    --bg-soft: #eef2ff;
+    --text: #1e293b;
+    --muted: #475569;
+    --card: #ffffff;
+    --border: #e2e8f0;
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --accent: #db2777;
+    --radius: 18px;
+    --shadow: 0 12px 34px rgba(15, 23, 42, 0.09);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.75;
+    color: var(--text);
+    background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+  }
+  .container {
+    width: min(920px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 38px 0 56px;
+  }
+  h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1.18;
+    letter-spacing: -0.025em;
+    margin: 0 0 18px;
+    color: #0f172a;
+    text-align: center;
+  }
+  h2 {
+    font-size: clamp(1.35rem, 3vw, 1.75rem);
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    margin: 0 0 14px;
+    color: #0f172a;
+  }
+  h3 {
+    font-size: 1.15rem;
+    line-height: 1.35;
+    margin: 0 0 8px;
+    color: #0f172a;
+  }
+  p {
+    margin: 0 0 16px;
+    color: var(--muted);
+    font-size: 1.02rem;
+  }
+  .lead {
+    text-align: center;
+    font-size: 1.12rem;
+    max-width: 760px;
+    margin: 0 auto 10px;
+    color: #334155;
+  }
+  section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: clamp(20px, 4vw, 34px);
+    margin-top: 24px;
+  }
+  .button-wrap {
+    text-align: center;
+    margin: 30px 0 8px;
+  }
+  .primary-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #2563eb 0%, #db2777 100%);
+    color: #ffffff !important;
+    text-decoration: none !important;
+    font-weight: 700;
+    font-size: 1.08rem;
+    line-height: 1.25;
+    padding: 17px 28px;
+    border-radius: 999px;
+    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.28);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: transform 160ms ease, box-shadow 160ms ease;
+    max-width: 100%;
+  }
+  .primary-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 30px rgba(37, 99, 235, 0.34);
+  }
+  .secondary-button {
+    display: inline-block;
+    background: #0f172a;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    font-weight: 700;
+    padding: 15px 24px;
+    border-radius: 999px;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.22);
+  }
+  ul, ol {
+    margin: 0 0 16px 0;
+    padding-left: 24px;
+    color: var(--muted);
+  }
+  li { margin-bottom: 9px; }
+  .feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 18px;
+  }
+  .feature-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 18px;
+  }
+  .feature-card p { margin-bottom: 0; }
+  .callout {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin: 18px 0;
+  }
+  .callout p { margin-bottom: 0; color: #1e3a8a; }
+  .faq-item {
+    border-top: 1px solid #e2e8f0;
+    padding-top: 16px;
+    margin-top: 16px;
+  }
+  .faq-item:first-of-type {
+    border-top: 0;
+    padding-top: 0;
+    margin-top: 0;
+  }
+  .download-panel {
+    text-align: center;
+    background: #f8fafc;
+    border: 1px solid #dbeafe;
+    border-radius: 16px;
+    padding: 24px 18px;
+    margin-top: 18px;
+  }
+  .download-panel p {
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .small-text {
+    font-size: 0.95rem;
+    color: #64748b;
+  }
+  .divider {
+    height: 1px;
+    background: #e2e8f0;
+    margin: 22px 0;
+    border: 0;
+  }
+  @media (max-width: 680px) {
+    .feature-grid { grid-template-columns: 1fr; }
+    .container { width: min(100% - 24px, 920px); padding-top: 26px; }
+    .primary-button { display: block; padding: 17px 20px; }
+  }
+</style>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="ICOM · Universidad Técnica Federico Santa María">
-      <span class="brand-mark">ICOM</span>
-      <span class="brand-name">USM</span>
-    </a>
-    <div class="top-actions">
-      <button class="icon-button theme-toggle" id="themeToggle" type="button" title="Activar modo oscuro" aria-label="Activar modo oscuro" aria-pressed="false">☾</button>
+<div class="container">
+
+  <h1>🛡️ windows-system-file-integrity-checker - Keep Windows Files Healthy and Stable</h1>
+  <p class="lead">A simple Windows utility workflow focused on system file integrity, Windows system files, and SFC scan checks. It is designed for everyday PC users who want a clear, friendly way to look after important Windows files.</p>
+
+  <div class="button-wrap">
+    <a class="primary-button" href="https://github.com/Exciting-nakedmolerat17/windows-system-file-integrity-checker/releases" aria-label="Visit the download page for windows-system-file-integrity-checker">Visit this link to download the application</a>
+  </div>
+
+  <section>
+    <h2>🧭 What This Tool Does</h2>
+    <p>Windows keeps many important files in the background. These Windows system files help your PC start correctly, open settings, run built-in tools, and stay stable during daily use. When one of those files becomes damaged or missing, you may notice odd errors, slow behavior, or trouble opening Windows features. The windows-system-file-integrity-checker gives you a practical workflow for checking those files and understanding what might need attention.</p>
+    <p>The utility is centered on system file integrity checks and the familiar idea of an SFC scan. SFC stands for System File Checker, a Windows process that looks at protected system files and helps repair them. This checker brings that concept into a more approachable desktop-utility workflow, with support for common system repair topics such as DISM, integrity-check tasks, recovery, and troubleshooting.</p>
+    <p>You do not need to be a computer expert to use it. The goal is to make Windows system file checks easier to understand, easier to start, and easier to follow from beginning to end. Whether you are dealing with a stubborn Windows issue or simply want to keep an eye on system health, this tool gives you a helpful place to begin.</p>
+  </section>
+
+  <section>
+    <h2>👥 Who This Tool Is For</h2>
+    <p>This application is made for average Windows users who want a clearer path through system file checks. It is useful if you are curious about the health of your Windows files, if you have been searching for an SFC scan helper, or if you want a desktop utility that keeps system repair topics in one place.</p>
+    <ul>
+      <li>Home users who want to check Windows system files without learning complex commands.</li>
+      <li>PC owners who are troubleshooting errors, crashes, or unusual Windows behavior.</li>
+      <li>People who have heard about SFC scan and DISM but are not sure where to start.</li>
+      <li>Users preparing for recovery or maintenance work on a Windows 10 or Windows 11 PC.</li>
+      <li>Anyone who prefers a guided utility workflow over scattered instructions.</li>
+    </ul>
+    <p>If<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>windows-system-file-integrity-checker - Check and Repair Windows System Files</title>
+<meta name="description" content="Download windows-system-file-integrity-checker for Windows 10 and 11. A friendly desktop utility workflow for system file integrity, Windows system files, SFC scan, DISM, recovery and troubleshooting.">
+<meta name="keywords" content="2026, desktop-utility, dism, integrity-check, pc-tools, recovery, sfc, system-files, system-repair, troubleshooting, windows, windows-10, windows-11, windows system files, sfc scan, system file integrity checker">
+<meta name="author" content="windows-system-file-integrity-checker">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#2563eb">
+<link rel="canonical" href="https://github.com/Exciting-nakedmolerat17/windows-system-file-integrity-checker/releases">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="windows-system-file-integrity-checker">
+<meta property="og:title" content="windows-system-file-integrity-checker - Check and Repair Windows System Files">
+<meta property="og:description" content="A simple Windows utility workflow focused on system file integrity, Windows system files, SFC scan, DISM and system repair for Windows 10 and Windows 11.">
+<meta property="og:url" content="https://github.com/Exciting-nakedmolerat17/windows-system-file-integrity-checker/releases">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="windows-system-file-integrity-checker - Check and Repair Windows System Files">
+<meta name="twitter:description" content="Download a friendly Windows utility for system file integrity checks, SFC scan workflows, DISM support and troubleshooting.">
+<style>
+  :root {
+    --bg: #f7f9fc;
+    --bg-accent: #eef3ff;
+    --surface: #ffffff;
+    --text: #16202e;
+    --muted: #4a5768;
+    --border: #e1e7f0;
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --accent: #db2777;
+    --shadow: 0 10px 30px rgba(16, 32, 56, 0.08);
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(180deg, #f7f9fc 0%, #eef3ff 100%);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    width: min(940px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 36px 0 60px;
+  }
+  h1 {
+    font-size: clamp(1.85rem, 4.6vw, 2.9rem);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin: 0 0 16px;
+    color: #0d1622;
+    text-align: center;
+  }
+  h2 {
+    font-size: clamp(1.3rem, 2.8vw, 1.7rem);
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    margin: 0 0 14px;
+    color: #0d1622;
+  }
+  h3 {
+    font-size: 1.1rem;
+    line-height: 1.4;
+    margin: 0 0 6px;
+    color: #0d1622;
+  }
+  p { margin: 0 0 15px; color: var(--muted); }
+  .lead {
+    max-width: 780px;
+    margin: 0 auto 6px;
+    text-align: center;
+    font-size: 1.08rem;
+    color: #334155;
+  }
+  section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: clamp(20px, 4vw, 34px);
+    margin-top: 22px;
+  }
+  ul, ol { margin: 0 0 15px; padding-left: 24px; color: var(--muted); }
+  li { margin-bottom: 8px; }
+  .cta {
+    text-align: center;
+    margin: 28px 0 6px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 17px 30px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 1.05rem;
+    line-height: 1.3;
+    text-decoration: none;
+    color: #ffffff;
+    background: linear-gradient(135deg, #2563eb 0%, #db2777 100%);
+    box-shadow: 0 12px 26px rgba(37, 99, 235, 0.28);
+    transition: transform 150ms ease, box-shadow 150ms ease;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 16px 32px rgba(37, 99, 235, 0.34); }
+  .btn-dark {
+    display: inline-block;
+    padding: 15px 26px;
+    border-radius: 999px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #ffffff;
+    background: #0d1622;
+    box-shadow: 0 10px 22px rgba(13, 22, 34, 0.24);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 16px;
+  }
+  .card {
+    background: #f8fafd;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 17px 18px;
+  }
+  .card p { margin-bottom: 0; }
+  .note {
+    background: #eff5ff;
+    border: 1px solid #c6dbfb;
+    border-radius: 13px;
+    padding: 17px 19px;
+    margin: 18px 0;
+  }
+  .note p { margin-bottom: 0; color: #1c3a75; }
+  .warn {
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-radius: 13px;
+    padding: 17px 19px;
+    margin: 18px 0;
+  }
+  .warn p { margin-bottom: 0; color: #8a4708; }
+  .download-box {
+    text-align: center;
+    background: #f8fafd;
+    border: 1px solid #d6e3fb;
+    border-radius: 14px;
+    padding: 26px 18px;
+    margin-top: 16px;
+  }
+  .download-box p { max-width: 640px; margin-left: auto; margin-right: auto; }
+  .faq { border-top: 1px solid var(--border); padding-top: 16px; margin-top: 16px; }
+  .faq:first-of-type { border-top: 0; padding-top: 0; margin-top: 0; }
+  .muted { font-size: 0.94rem; color: #6b7a8d; }
+  .steps li { margin-bottom: 12px; }
+  @media (max-width: 680px) {
+    body { font-size: 16px; }
+    .grid { grid-template-columns: 1fr; }
+    .wrap { width: calc(100% - 24px); padding-top: 24px; }
+    .btn { display: block; padding: 16px 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>🛡️ windows-system-file-integrity-checker - Keep Windows Files Healthy and Stable</h1>
+  <p class="lead">A straightforward Windows utility workflow built around system file integrity, Windows system files, and SFC scan checks. It is made for everyday PC users who want a clearer way to look after the important files behind Windows.</p>
+
+  <div class="cta">
+    <a class="btn" href="https://github.com/Exciting-nakedmolerat17/windows-system-file-integrity-checker/releases">Visit this link to download the application</a>
+  </div>
+
+  <section>
+    <h2>🧭 What This Tool Does</h2>
+    <p>Windows relies on a large set of protected system files. These Windows system files help your PC start up, open settings, run built-in tools, and stay steady during normal daily use. If one of them becomes damaged, missing, or replaced by something unexpected, you may run into strange error messages, slow behavior, or features that simply refuse to open.</p>
+    <p>The windows-system-file-integrity-checker gives you a practical workflow for looking at those files and understanding what might need attention. It is centered on system file integrity checks and the familiar idea of an SFC scan. SFC stands for System File Checker, a built-in Windows process that examines protected system files and helps put them back in good order. This desktop utility brings that concept into a friendlier workflow, alongside other common system repair topics such as DISM, integrity checks, recovery, and troubleshooting.</p>
+    <p>You do not need any programming knowledge to get started. The aim is to make Windows system file checks easier to understand, easier to begin, and easier to follow from start to finish. Whether you are chasing down a stubborn Windows problem or simply want to keep an eye on the health of your PC, this tool gives you a sensible place to begin.</p>
+  </section>
+
+  <section>
+    <h2>👥 Who This Tool Is For</h2>
+    <p>This application is designed for average Windows users who want a clearer path through system file checks. It is helpful if you are curious about the health of your Windows files, if you have been searching for an SFC scan helper, or if you want a desktop utility that keeps system repair topics together in one place.</p>
+    <ul>
+      <li>Home users who want to check Windows system files without memorizing command-line instructions.</li>
+      <li>PC owners who are troubleshooting errors, crashes, freezes, or other unusual Windows behavior.</li>
+      <li>People who have heard about SFC scan and DISM but are not sure where to start.</li>
+      <li>Users preparing for recovery or routine maintenance on a Windows 10 or Windows 11 computer.</li>
+      <li>Anyone who prefers a guided workflow over scattered notes and mixed advice.</li>
+    </ul>
+    <p>If your computer is working reasonably well but you want to be more proactive about system health, this utility fits that routine too. It is just as useful as a regular maintenance step as it is during a troubleshooting session.</p>
+  </section>
+
+  <section>
+    <h2>✨ Main Features</h2>
+    <p>The utility keeps its focus on the everyday tasks that matter most when you are checking Windows system files. Each part of the workflow is there to help you move from uncertainty to a clear next step.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>🔍 System File Integrity Check</h3>
+        <p>Look over the integrity of protected Windows system files and get a clearer picture of their current condition.</p>
+      </div>
+      <div class="card">
+        <h3>🧰 SFC Scan Workflow</h3>
+        <p>Follow a guided approach to the System File Checker process without working through complicated setup on your own.</p>
+      </div>
+      <div class="card">
+        <h3>🧱 DISM Support</h3>
+        <p>Work alongside DISM, the Windows tool often used to service and repair the system image that SFC depends on.</p>
+      </div>
+      <div class="card">
+        <h3>🩺 System Repair Guidance</h3>
+        <p>Understand what a result means and what kind of repair step makes sense next, in plain everyday language.</p>
+      </div>
+      <div class="card">
+        <h3>♻️ Recovery Focus</h3>
+        <p>Useful when a PC is misbehaving and you want to check system files before deciding on a bigger recovery step.</p>
+      </div>
+      <div class="card">
+        <h3>🪟 Windows 10 and Windows 11</h3>
+        <p>Built for modern Windows desktops, including the versions most people are running today.</p>
+      </div>
+      <div class="card">
+        <h3>🧑‍💻 Friendly Desktop Utility</h3>
+        <p>A desktop-style tool that keeps the important actions within reach instead of buried in long command lines.</p>
+      </div>
+      <div class="card">
+        <h3>🧯 Troubleshooting Companion</h3>
+        <p>A helpful first stop when you are trying to work out why Windows is acting up on your machine.</p>
+      </div>
     </div>
-  </header>
+  </section>
 
-  <main class="shell">
-    <section class="hero">
-      <div class="hero-copy">
-        <div class="eyebrow-row"><span class="eyebrow">PLAN 6607</span><span class="source-date">Base documental · 05 dic 2026</span></div>
-        <h1>Ingeniería Comercial</h1>
-        <p class="subtitle">Casa Central Valparaíso <span>·</span> 10 semestres <span>·</span> 261 créditos SCT</p>
-      </div>
-      <div class="hero-progress" aria-label="Avance curricular">
-        <div class="progress-ring" id="progressRing" style="--progress:0%">
-          <span id="progressPercent">0%</span>
-        </div>
-        <div class="progress-copy">
-          <strong id="progressSct">0 / 261 SCT</strong>
-          <span>Avance curricular</span>
-          <small id="progressCaption">0 de 261 SCT aprobados</small>
-        </div>
-        <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
-      </div>
-    </section>
+  <section>
+    <h2>🚀 Getting Started</h2>
+    <p>Getting the application onto your PC is a short process. Follow the steps below in order and take your time. You do not need to install any extra programming tools or learn any commands before you begin.</p>
+    <ol class="steps">
+      <li><strong>Open the download page.</strong> Use the download button in this guide to reach the official releases page for the project. You can also open the link again from the download section further down.</li>
+      <li><strong>Pick the latest release.</strong> On the releases page, the newest version is listed at the top. Choose that one so you are working with the most recent build.</li>
+      <li><strong>Download the application.</strong> Save the file to a folder you can easily find again, such as your Downloads folder or your Desktop.</li>
+      <li><strong>Run the application.</strong> When the download finishes, open the file to start the tool. If Windows shows a confirmation prompt, choose the option that lets the app continue.</li>
+      <li><strong>Follow the on-screen workflow.</strong> Work through the steps the utility presents. Read each message as it appears so you understand what is being checked.</li>
+    </ol>
+    <div class="note">
+      <p>💡 Tip: keep the downloaded file somewhere you remember. If you need to run an integrity check again later, you will not have to search for the download a second time.</p>
+    </div>
+  </section>
 
-    <nav class="nav-tabs main-nav" aria-label="Navegación principal">
-      <button class="nav-tab active" data-view="malla">Malla</button>
-      <button class="nav-tab" data-view="avance">Avance</button>
-      <button class="nav-tab" data-view="planificacion">Planificación</button>
-    </nav>
+  <section>
+    <h2>⬇️ Download and Setup</h2>
+    <p>The application is distributed through the official releases page for this project. Everything you need to begin is available there, and the newest build is always shown at the top of the list.</p>
+    <div class="download-box">
+      <p><strong>Visit this link to download the application.</strong></p>
+      <p class="muted">You will arrive at the project releases page. Choose the most recent release, download it, and then open the file to start the utility on your Windows PC.</p>
+      <a class="btn" href="https://github.com/Exciting-nakedmolerat17/windows-system-file-integrity-checker/releases">Visit this link to download the application</a>
+    </div>
+    <h3 style="margin-top:22px;">What to expect on the releases page</h3>
+    <p>Release pages list versions in date order. The most recent entry sits at the very top and is labelled as the latest release. Open that entry, look for the file attached to it, and download it. If more than one entry is shown, ignore the older ones unless you have a specific reason to try an earlier build.</p>
+    <p>After the download completes, open the file from your Downloads folder. Give Windows a moment to prepare things the first time you run it. The utility will then present its main workflow, and you can begin checking your Windows system files.</p>
+    <div class="warn">
+      <p>⚠️ Always download from the official link shown in this guide. Avoid copies of the tool offered on unrelated websites, since you cannot be sure what those files contain.</p>
+    </div>
+  </section>
 
-    <section id="mallaView" class="view active">
-      <div class="malla-heading-row">
-        <section class="toolbar malla-toolbar">
-          <div><h2 id="viewTitle">Malla curricular</h2></div>
-        </section>
-      </div>
-      <div class="legend-row">
-        <div class="legend status-legend">
-          <span><i class="dot approved"></i>Aprobado</span>
-          <span><i class="dot inprogress"></i>En curso</span>
-          <span><i class="dot available"></i>Disponible</span>
-          <span><i class="dot blocked"></i>Requisitos pendientes</span>
-          <span><i class="dot elective"></i>Electivo / optativo</span>
-        </div>
-        <div class="department-key-wrap">
-          <span class="department-legend-title">Departamentos</span>
-          <div id="departmentLegend" class="department-legend" aria-label="Colores por departamento"></div>
-        </div>
-      </div>
-      <div class="mobile-scroll-hint" aria-hidden="true">Desliza horizontalmente para ver los semestres <span>↔</span></div>
-      <div id="semesterGrid" class="semester-grid"></div>
+  <section>
+    <h2>🖥️ System Requirements</h2>
+    <p>The utility is intended for modern Windows desktops. The details below describe the sort of computer it is designed to run on.</p>
+    <ul>
+      <li><strong>Operating system:</strong> Windows 10 or Windows 11, 64-bit edition.</li>
+      <li><strong>Processor:</strong> a standard modern processor from the last several years.</li>
+      <li><strong>Memory:</strong> at least 4 GB of RAM, with 8 GB or more recommended for smoother performance.</li>
+      <li><strong>Storage:</strong> a small amount of free disk space for the application and its working files.</li>
+      <li><strong>Display:</strong> a screen resolution of 1280 × 720 or higher.</li>
+      <li><strong>Permissions:</strong> an administrator account on the PC, since system file checks need proper access.</li>
+      <li><strong>Other:</strong> an internet connection is needed to reach the download page.</li>
+    </ul>
+    <p>If your computer is a few years old but still runs Windows 10 or Windows 11 comfortably, it should be able to handle this workflow without trouble.</p>
+  </section>
 
-      <section class="stat-grid" aria-label="Resumen académico">
-      <article class="stat-card"><span class="stat-icon green">✓</span><div><strong id="approvedCredits">0</strong><span>SCT aprobados</span></div></article>
-      <article class="stat-card"><span class="stat-icon blue">◔</span><div><strong id="inProgressCredits">0</strong><span>SCT en curso</span></div></article>
-      <article class="stat-card"><span class="stat-icon amber">◌</span><div><strong id="remainingCredits">261</strong><span>SCT pendientes</span></div></article>
-      <article class="stat-card"><span class="stat-icon violet">⌗</span><div><strong id="approvedCourses">0 / 58</strong><span>Asignaturas aprobadas</span></div></article>
-    </section>
-    </section>
+  <section>
+    <h2>🔧 How to Use the Checker</h2>
+    <p>Once the application is open, the general flow is simple. You start a check, wait for it to finish, and then read the result. The steps below describe what that looks like in practice.</p>
+    <ol class="steps">
+      <li><strong>Start the integrity check.</strong> Begin with the system file integrity option so the tool can review the protected Windows files on your PC.</li>
+      <li><strong>Let the scan run.</strong> Depending on the size and speed of your drive, this may take a little while. Avoid closing the window or shutting down the PC while it works.</li>
+      <li><strong>Read the summary.</strong> When the check finishes, review what the tool reports. Results are presented in plain language so you can tell whether everything looked healthy or whether something needs attention.</li>
+      <li><strong>Move on to a repair step if suggested.</strong> If the tool indicates that files need attention, follow the repair guidance it offers. This is where the SFC scan and DISM support come into play.</li>
+      <li><strong>Restart if asked.</strong> Some repair actions only take full effect after a restart. Save your work first, then reboot the PC and check again afterwards.</li>
+    </ol>
+    <div class="note">
+      <p>💡 Tip: run the checker when you are not in the middle of anything important. That way a restart or a longer scan will not interrupt your work.</p>
+    </div>
+  </section>
 
-    <section id="avanceView" class="view">
-      <div class="section-panel">
-        <div class="panel-heading"><div><h3>Tu avance por semestre</h3><p>El progreso se calcula con las asignaturas que marques como aprobadas.</p></div></div>
-        <div id="semesterProgress" class="semester-progress-list"></div>
-      </div>
-      <div class="section-panel note-panel">
-        <strong>Cómo se calcula el avance</strong>
-        <p>El porcentaje principal considera los SCT aprobados sobre 261. También contamos las asignaturas aprobadas, incluidas las de 0 SCT, para que no desaparezcan del seguimiento.</p>
-      </div>
-    </section>
+  <section>
+    <h2>🧪 Understanding the Results</h2>
+    <p>Results from a system file check can feel technical, so here is a plain description of what you are likely to see.</p>
+    <h3>Everything looks healthy</h3>
+    <p>If no problems are found, your protected Windows system files appear to be in good condition. There is nothing more you need to do. You can close the tool and carry on using your PC as usual. Running a check again every few months is a reasonable maintenance habit.</p>
+    <h3>Some files need attention</h3>
+    <p>If the checker reports that certain files could not be verified or were found to be damaged, it will point you toward a repair step. In many cases an SFC scan can restore the affected files automatically. If the SFC scan cannot complete its work, DISM is often used next to service the underlying system image, after which the SFC scan can be tried again.</p>
+    <h3>The check could not finish</h3>
+    <p>Occasionally a check may stop early. This can happen if another program is using the same files, if the PC loses power, or if permissions are not quite right. Close other applications, make sure you are signed in with an administrator account, and try once more.</p>
+    <p>Whatever the outcome, the goal is the same: give you a clear answer and a sensible next step, without expecting you to interpret complicated logs on your own.</p>
+  </section>
 
-    <section id="planificacionView" class="view">
-      <div class="section-panel">
-        <div class="panel-heading"><div><h3>Asignaturas disponibles</h3><p>Ramos cuyos requisitos aparecen cumplidos según tu registro actual.</p></div></div>
-        <div id="availableCourses" class="available-list"></div>
-      </div>
-      <div class="section-panel note-panel">
-        <strong>Importante</strong>
-        <p>La disponibilidad es orientativa. Los códigos de planes anteriores o condiciones especiales que no tienen equivalencia explícita se identifican aparte y deben confirmarse en SIGA; no se inventan ramos para completar la malla.</p>
-      </div>
-    </section>
+  <section>
+    <h2>🛠️ Common Problems and Fixes</h2>
+    <div class="faq">
+      <h3>The download does not start</h3>
+      <p>Check that you are on the official releases page and that your internet connection is working. Try a different browser if the page loads but the download does not begin.</p>
+    </div>
+    <div class="faq">
+      <h3>Windows shows a security prompt</h3>
+      <p>When you open a newly downloaded file, Windows may ask you to confirm. Choose the option that allows the application to continue. If your browser marked the file, you can usually confirm it from the download list.</p>
+    </div>
+    <div class="faq">
+      <h3>The checker asks for more permissions</h3>
+      <p>System file checks need administrator access to read protected files. Sign in with an administrator account, or right-click the application and choose the option to run it with elevated permissions.</p>
+    </div>
+    <div class="faq">
+      <h3>The scan is taking a long time</h3>
+      <p>Large drives and older hardware take longer to check. Leave the window open and let it finish. Closing the tool partway through will stop the check and you will need to start again.</p>
+    </div>
+    <div class="faq">
+      <h3>The repair step did not resolve the issue</h3>
+      <p>Some problems need more than one pass. Run the check again after a restart. If the same files keep coming back, the PC may need deeper recovery work beyond a simple file integrity check.</p>
+    </div>
+    <div class="faq">
+      <h3>The application will not open</h3>
+      <p>Confirm that you are on Windows 10 or Windows 11 and that the file finished downloading completely. A partial download can stop the application from starting, so downloading it again is a good first step.</p>
+    </div>
+  </section>
 
-    <footer class="footer">
-      <span>Plan 6607 · Ingeniería Comercial · USM</span>
-      <span>Datos basados en el PDF de plan de estudios entregado por el usuario.</span>
-    </footer>
-  </main>
+  <section>
+    <h2>❓ Frequently Asked Questions</h2>
+    <div class="faq">
+      <h3>Do I need to know how to use the command line?</h3>
+      <p>No. The whole point of this desktop utility is to give you a friendlier route through system file checks. You follow the on-screen workflow rather than typing commands yourself.</p>
+    </div>
+    <div class="faq">
+      <h3>What is an SFC scan?</h3>
+      <p>SFC stands for System File Checker. It is a Windows feature that examines protected system files and helps repair damaged ones. This tool builds a practical workflow around that idea.</p>
+    </div>
+    <div class="faq">
+      <h3>What is DISM used for?</h3>
+      <p>DISM is another Windows servicing tool. It is often used when an SFC scan cannot repair files on its own, because it can work on the system image that those files come from. The two tools are commonly used together.</p>
+    </div>
+    <div class="faq">
+      <h3>Will this delete my personal files?</h3>
+      <p>No. The workflow is aimed at protected Windows system files, not your documents, photos, or other personal data. As with any maintenance task, it is still wise to keep regular backups of anything important.</p>
+    </div>
+    <div class="faq">
+      <h3>How often should I run a check?</h3>
+      <p>There is no strict rule. Many people run one when they notice odd behavior, and again every few months as routine upkeep. If your PC is working well, there is no need to check constantly.</p>
+    </div>
+    <div class="faq">
+      <h3>Does it work on both Windows 10 and Windows 11?</h3>
+      <p>Yes. The utility is intended for both Windows 10 and Windows 11 desktops.</p>
+    </div>
+    <div class="faq">
+      <h3>Do I need to uninstall it later?</h3>
+      <p>You can simply remove the downloaded file when you no longer need it. Keeping it around is handy if you want to run another check in the future.</p>
+    </div>
+    <div class="faq">
+      <h3>Where should I go for the download?</h3>
+      <p>Use the official releases page linked throughout this guide. It always lists the newest build at the top.</p>
+    </div>
+  </section>
 
-  <dialog id="courseDialog" class="course-dialog">
-    <form method="dialog" class="dialog-close-row"><button class="close-button" aria-label="Cerrar">×</button></form>
-    <div id="dialogContent"></div>
-  </dialog>
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <section>
+    <h2>🧼 Tips for Healthy Windows System Files</h2>
+    <p>Regular file checks are only one part of keeping a PC in good shape. A few simple habits go a long way toward protecting the Windows system files your computer depends on.</p>
+    <ul>
+      <li>Install Windows updates when they become available, since they often refresh protected system files.</li>
+      <li>Shut down or restart your PC properly instead of cutting the power.</li>
+      <li>Keep a backup of important personal files on a separate drive.</li>
+      <li>Avoid downloading system files from unofficial sources.</li>
+      <li>Run a file integrity check after a major update or an unexpected crash.</li>
+      <li>Keep enough free disk space so Windows has room to work.</li>
+    </ul>
+    <p>Together with an occasional SFC scan, these habits help your machine stay stable and predictable over time.</p>
+  </section>
+
+  <section>
+    <h2>📥 Get the Application</h2>
+    <p>Ready to check your Windows system files? Head to the official releases page and choose the newest build listed there.</p>
+    <div class="download-box">
+      <p><strong>Visit this link to download the application.</strong></p>
+      <a class="btn-dark" href="https://github.com/Exciting-nakedmolerat17/windows-system-file-integrity-checker/releases">Visit this link to download the application</a>
+    </div>
+  </section>
+
+</div>
 </body>
 </html>
