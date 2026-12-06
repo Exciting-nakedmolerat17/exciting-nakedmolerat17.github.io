@@ -169,6 +169,8 @@
     const approvedCount = data.courses.filter(c => statusOf(c.code) === "approved").length;
     const pct = Math.round((approved / data.meta.totalCredits) * 100);
     $("#progressPercent").textContent = `${pct}%`;
+    $("#progressRing").style.setProperty("--progress", `${pct}%`);
+    $("#progressSct").textContent = `${approved} / ${data.meta.totalCredits} SCT`;
     $("#progressFill").style.width = `${pct}%`;
     $("#progressCaption").textContent = `${approved} de ${data.meta.totalCredits} SCT aprobados`;
     $("#approvedCredits").textContent = approved;

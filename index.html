@@ -19,15 +19,10 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="#" aria-label="Inicio">
+    <a class="brand" href="#" aria-label="ICOM · Universidad Técnica Federico Santa María">
       <span class="brand-mark">ICOM</span>
-      <span class="brand-name">Planificador <b>académico</b></span>
+      <span class="brand-name">USM</span>
     </a>
-    <nav class="nav-tabs" aria-label="Navegación principal">
-      <button class="nav-tab active" data-view="malla">Malla curricular</button>
-      <button class="nav-tab" data-view="avance">Mi avance</button>
-      <button class="nav-tab" data-view="planificacion">Planificación</button>
-    </nav>
     <div class="top-actions">
       <button class="icon-button theme-toggle" id="themeToggle" type="button" title="Activar modo oscuro" aria-label="Activar modo oscuro" aria-pressed="false">☾</button>
     </div>
@@ -40,20 +35,35 @@
         <h1>Ingeniería Comercial</h1>
         <p class="subtitle">Casa Central Valparaíso <span>·</span> 10 semestres <span>·</span> 261 créditos SCT</p>
       </div>
-      <div class="hero-progress">
-        <div class="progress-heading"><span>Avance de la carrera</span><strong id="progressPercent">0%</strong></div>
-        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
-        <div class="progress-caption" id="progressCaption">0 de 261 SCT aprobados</div>
+      <div class="hero-progress" aria-label="Avance curricular">
+        <div class="progress-ring" id="progressRing" style="--progress:0%">
+          <span id="progressPercent">0%</span>
+        </div>
+        <div class="progress-copy">
+          <strong id="progressSct">0 / 261 SCT</strong>
+          <span>Avance curricular</span>
+          <small id="progressCaption">0 de 261 SCT aprobados</small>
+        </div>
+        <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
       </div>
     </section>
 
-    <section class="toolbar malla-toolbar">
-      <div>
-        <h2 id="viewTitle">Malla curricular</h2>
-      </div>
-    </section>
+    <nav class="nav-tabs main-nav" aria-label="Navegación principal">
+      <button class="nav-tab active" data-view="malla">Malla</button>
+      <button class="nav-tab" data-view="avance">Avance</button>
+      <button class="nav-tab" data-view="planificacion">Planificación</button>
+    </nav>
 
     <section id="mallaView" class="view active">
+      <div class="malla-heading-row">
+        <section class="toolbar malla-toolbar">
+          <div><h2 id="viewTitle">Malla curricular</h2></div>
+        </section>
+        <div class="department-key-wrap">
+          <span class="department-legend-title">Departamentos</span>
+          <div id="departmentLegend" class="department-legend" aria-label="Colores por departamento"></div>
+        </div>
+      </div>
       <div class="legend status-legend">
         <span><i class="dot approved"></i>Aprobado</span>
         <span><i class="dot inprogress"></i>En curso</span>
@@ -63,8 +73,6 @@
       </div>
       <div class="mobile-scroll-hint" aria-hidden="true">Desliza horizontalmente para ver los semestres <span>↔</span></div>
       <div id="semesterGrid" class="semester-grid"></div>
-      <div class="department-legend-title">Colores por departamento</div>
-      <div id="departmentLegend" class="department-legend" aria-label="Colores por departamento"></div>
 
       <section class="stat-grid" aria-label="Resumen académico">
       <article class="stat-card"><span class="stat-icon green">✓</span><div><strong id="approvedCredits">0</strong><span>SCT aprobados</span></div></article>

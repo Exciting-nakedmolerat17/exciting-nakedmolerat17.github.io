@@ -1,4 +1,4 @@
-# Plan de Carrera · Ingeniería Comercial USM — v2.9
+# Plan de Carrera · Ingeniería Comercial USM — v3.0
 
 ## Actualización v1.3
 
@@ -113,3 +113,15 @@ Se elimina de la leyenda el mensaje «✓ en el círculo = marcar como aprobado�
 - Se aumenta la separación vertical entre el encabezado principal y el título «Malla curricular».
 - Se amplía ligeramente el espacio entre el título, la leyenda de estados y el contenido, manteniendo la alineación horizontal.
 - Se ajustan los mismos espacios para celular.
+
+
+## Rediseño visual v3.0
+- Nueva identidad minimalista-tecnológica: azul institucional suave, superficies claras, geometría de fondo discreta y tipografía sobria.
+- Encabezado simplificado a ICOM | USM.
+- Navegación Malla / Avance / Planificación bajo el encabezado principal.
+- Indicador circular de avance vinculado al cálculo real de SCT aprobados.
+- Leyenda de departamentos junto al título de la malla.
+- Malla de escritorio en cinco columnas y dos filas; en celular conserva el desplazamiento horizontal entre semestres.
+- Tarjetas de ramos más limpias con acentos pastel por departamento.
+- Modo oscuro rediseñado para mantener el mismo lenguaje visual.
+- Se preservan los datos académicos, requisitos, estados y tacha diagonal de aprobación.
