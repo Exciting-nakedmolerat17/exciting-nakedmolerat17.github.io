@@ -145,6 +145,23 @@
     return ["ICS801","ICS802","ICS803","ICS700","ICS701"].includes(course.code);
   }
   function formatCredits(n) { return `${n} SCT`; }
+  function renderDepartmentLegend() {
+    const target = $("#departmentLegend");
+    const counts = data.courses.reduce((acc, course) => {
+      acc[course.department] = (acc[course.department] || 0) + 1;
+      return acc;
+    }, {});
+    const departments = DEPARTMENT_ORDER.filter(name => counts[name]);
+    target.innerHTML = departments.map(name => {
+      const theme = DEPARTMENTS[name];
+      return `<span class="department-key">
+        <i style="background:${theme.color}" aria-hidden="true"></i>
+        <span>${name}</span>
+        <small>${counts[name]}</small>
+      </span>`;
+    }).join("");
+  }
+
   function renderStats() {
     const approved = approvedCredits();
     const inProgress = inProgressCredits();
@@ -236,6 +253,7 @@
   }
   function renderAll() {
     renderStats();
+    renderDepartmentLegend();
     renderMalla();
     renderSemesterProgress();
     renderAvailable();

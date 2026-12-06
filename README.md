@@ -1,4 +1,4 @@
-# Plan de Carrera · Ingeniería Comercial USM — v2.6
+# Plan de Carrera · Ingeniería Comercial USM — v2.7
 
 ## Actualización v1.3
 
@@ -96,3 +96,9 @@ Se elimina de la leyenda el mensaje «✓ en el círculo = marcar como aprobado�
 - El aviso de desplazamiento horizontal se muestra únicamente en teléfonos táctiles estrechos (hasta 700 px, sin hover y con puntero coarse); queda forzado a ocultarse en PC, incluso si se reduce el ancho de la ventana.
 - Se eliminan los botones de importar/exportar respaldos y sus funciones.
 - Se reinicia el avance anterior usando una nueva clave local. Cada persona debe marcar nuevamente sus ramos; desde entonces, el progreso se guarda automáticamente en el navegador de ese dispositivo.
+
+
+## Ajustes v2.7
+- El resumen académico (SCT aprobados, en curso, pendientes y asignaturas aprobadas) ahora aparece debajo de la malla curricular.
+- Se implementa el contenido de la leyenda de colores por departamento, que antes estaba vacía: cada color muestra su departamento y cantidad de asignaturas.
+- Se mejora la legibilidad de la leyenda en modo claro, oscuro y celular.
