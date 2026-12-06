@@ -1,4 +1,4 @@
-# Plan de Carrera · Ingeniería Comercial USM — v3.0
+# Plan de Carrera · Ingeniería Comercial USM — v3.1
 
 ## Actualización v1.3
 
@@ -125,3 +125,9 @@ Se elimina de la leyenda el mensaje «✓ en el círculo = marcar como aprobado�
 - Tarjetas de ramos más limpias con acentos pastel por departamento.
 - Modo oscuro rediseñado para mantener el mismo lenguaje visual.
 - Se preservan los datos académicos, requisitos, estados y tacha diagonal de aprobación.
+
+
+## Ajustes v3.1
+- Se aumenta el espacio entre la navegación y el contenido de la malla.
+- En escritorio se muestran los diez semestres en una sola fila, como en la versión anterior.
+- En celular se conserva el desplazamiento horizontal entre semestres.
