@@ -54,16 +54,11 @@
       <button class="nav-tab" data-view="planificacion">Planificación</button>
     </nav>
 
+    <section class="toolbar malla-toolbar">
+      <div><h2 id="viewTitle">Malla curricular</h2></div>
+    </section>
+
     <section id="mallaView" class="view active">
-      <div class="malla-heading-row">
-        <section class="toolbar malla-toolbar">
-          <div><h2 id="viewTitle">Malla curricular</h2></div>
-        </section>
-        <div class="department-key-wrap">
-          <span class="department-legend-title">Departamentos</span>
-          <div id="departmentLegend" class="department-legend" aria-label="Colores por departamento"></div>
-        </div>
-      </div>
       <div class="legend status-legend">
         <span><i class="dot approved"></i>Aprobado</span>
         <span><i class="dot inprogress"></i>En curso</span>
@@ -73,6 +68,8 @@
       </div>
       <div class="mobile-scroll-hint" aria-hidden="true">Desliza horizontalmente para ver los semestres <span>↔</span></div>
       <div id="semesterGrid" class="semester-grid"></div>
+      <div class="department-legend-title">Colores por departamento</div>
+      <div id="departmentLegend" class="department-legend" aria-label="Colores por departamento"></div>
 
       <section class="stat-grid" aria-label="Resumen académico">
       <article class="stat-card"><span class="stat-icon green">✓</span><div><strong id="approvedCredits">0</strong><span>SCT aprobados</span></div></article>
