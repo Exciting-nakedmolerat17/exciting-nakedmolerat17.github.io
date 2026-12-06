@@ -1,4 +1,4 @@
-# Plan de Carrera · Ingeniería Comercial USM — v3.1
+# Plan de Carrera · Ingeniería Comercial USM — v3.2
 
 ## Actualización v1.3
 
@@ -131,3 +131,11 @@ Se elimina de la leyenda el mensaje «✓ en el círculo = marcar como aprobado�
 - Se aumenta el espacio entre la navegación y el contenido de la malla.
 - En escritorio se muestran los diez semestres en una sola fila, como en la versión anterior.
 - En celular se conserva el desplazamiento horizontal entre semestres.
+
+
+## Ajustes v3.2
+- Las pestañas Malla, Avance y Planificación bajan ligeramente para separarse del encabezado.
+- El título «Malla curricular» queda alineado al margen izquierdo del contenido.
+- La leyenda de estados (Aprobado, En curso, etc.) queda justo debajo del título y alineada a su izquierda.
+- La leyenda de departamentos se mueve a la derecha, en la misma línea de la leyenda de estados.
+- En celular las leyendas se apilan para evitar que se compriman o se corten.
